@@ -3,7 +3,7 @@ package com.mahadev.java.interviewquestions;
 public class ReverseNumber {
 	public static void main(String[] args) {
 		int num=1234;
-		System.out.println("Reversed Number of "+ num+ "is: "+ reverseNumber(num));
+		System.out.println("ReversZed Number of "+ num+ "is: "+ reverseNumber(num));
 		reverseNumber2(num);
 	}
 	public static int reverseNumber(int num) {
