@@ -1,3 +1,5 @@
-.settings/
+*.class
+# Eclipse
+.project
 .classpath
-.project   
+.settings/   
